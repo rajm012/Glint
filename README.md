@@ -4,6 +4,13 @@ A small desktop shell for Windows 11 in Rust. It replaces the Windows taskbar, t
 settings with its own. One exe, one dependency (Microsoft's `windows` crate), no web view and no GPU context:
 everything is painted by a small software canvas in `src/gfx.rs`.
 
+![The bar at the bottom of the screen: control panel on the left, apps in the middle, tray, Wi-Fi, volume, battery, notifications and clock on the right](docs/bar.jpg)
+
+![The three parts of the bar up close](docs/parts.jpg)
+
+All three parts are out here (`autohide = false`). Normally they stay hidden, and each comes out when you touch the edge
+of the screen near it.
+
 ## Download
 
 Get `glint.exe` from the [latest release](https://github.com/rajm012/glint/releases/latest). It needs 64-bit Windows 11
@@ -94,3 +101,7 @@ The bar appears on the primary screen only. The list of past notifications is st
 (the bell, or Win+N), because Windows shares it only with packaged apps. Joining a new network that needs a password opens the
 Windows prompt. App-defined jump list tasks and preview buttons are not shown. While a program running as administrator
 is in front, Win and Alt+Tab go to Windows.
+
+## License
+
+[MIT](LICENSE)

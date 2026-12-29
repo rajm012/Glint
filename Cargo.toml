@@ -2,6 +2,7 @@
 name = "glint"
 version = "0.1.0"
 edition = "2021"
+license = "MIT"
 description = "A featherweight desktop shell for Windows 11: dock, launcher, control panel."
 
 [features]
