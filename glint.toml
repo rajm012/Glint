@@ -1,0 +1,24 @@
+# Glint settings. Save this file while Glint is running and it updates within two seconds.
+
+position = "bottom"      # bottom or top
+autohide = true          # slide away until the pointer touches the screen edge
+reserve_space = false    # with autohide off: false floats over windows, true shrinks them to fit
+replace_taskbar = true   # false brings the Windows taskbar back
+
+blur = true              # acrylic blur behind Start, panel and switcher
+opacity = 0.72           # 0.2 to 1.0, tint strength over the blur
+size = 48                # bar height
+margin = 8               # gap to the screen edge
+
+border = true            # accent outline on the active window
+clock_24h = false
+alt_tab = true           # replace Alt+Tab with live previews
+win_key = true           # tapping Win opens Glint's Start (Ctrl+Esc still opens the Windows one)
+clipboard = true         # keep the last 30 copied texts, in memory only
+touchpad = true          # slide the right edge of the touchpad for volume, left for brightness, bottom to skip tracks
+
+key_launcher = "alt+space"
+key_panel = "ctrl+alt+c"
+key_tile = "ctrl+alt+t"
+key_clipboard = "ctrl+alt+v"
+key_quit = "ctrl+alt+shift+q"

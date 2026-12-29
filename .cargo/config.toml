@@ -1,0 +1,4 @@
+# Use the linker and C runtime that ship with Rust. On this machine the default picks up
+# Strawberry Perl's gcc, whose runtime does not match, and every program then crashes at start.
+[build]
+rustflags = ["-Clink-self-contained=yes"]
