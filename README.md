@@ -4,6 +4,19 @@ A small desktop shell for Windows 11 in Rust. It replaces the Windows taskbar, t
 settings with its own. One exe, one dependency (Microsoft's `windows` crate), no web view and no GPU context:
 everything is painted by a small software canvas in `src/gfx.rs`.
 
+## Download
+
+Get `glint.exe` from the [latest release](https://github.com/rajm012/glint/releases/latest). It needs 64-bit Windows 11
+and nothing else.
+
+1. Put it in a folder of its own and double-click it. Your Windows taskbar goes away and Glint takes its place: touch the
+   bottom edge of the screen to bring it out.
+2. To stop, press Ctrl+Alt+Shift+Q. The Windows taskbar comes back.
+3. To keep it, open a terminal in that folder and run `.\glint.exe --install`. It then starts every time you sign in.
+
+The file is not signed, so Windows may warn you the first time ("More info", then "Run anyway"). If you would rather not,
+build it yourself: see [Build](#build).
+
 ## Run
 
     glint              start
